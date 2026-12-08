@@ -72,10 +72,10 @@ proc selfupdate::get_current_version {mp_source_path} {
         set release_version_urls [list]
         if {[can_use_https github]} {
             lappend release_version_urls \
-                "https://raw.githubusercontent.com/alex-free/tigerports-base/master/config/RELEASE_URL"
+                "https://raw.githubusercontent.com/alex-free/macports-base/tigerports/config/RELEASE_URL"
         } else {
             lappend release_version_urls \
-                "http://tigerports.com/macports/distfiles/MacPorts/RELEASE_URL"
+                "http://tigerports.su/macports/distfiles/MacPorts/RELEASE_URL"
         }
     }
 
@@ -169,7 +169,7 @@ proc selfupdate::download_source {mp_source_path macports_version_new} {
                 "https://github.com/alex-free/tigerports-base/releases/download/v{version}/TigerPorts-{version}.tar.bz2"
         } else {
             lappend release_urls \
-                "http://tigerports.com/macports/distfiles/MacPorts/TigerPorts-{version}.tar.bz2"
+                "http://tigerports.su/macports/distfiles/MacPorts/TigerPorts-{version}.tar.bz2"
         }
     }
 

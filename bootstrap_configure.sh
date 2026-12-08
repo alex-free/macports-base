@@ -41,7 +41,7 @@ if [[ ! -w "$prefix" ]]; then
 fi
 
 bootstrap=$prefix/bootstrap
-bootstrap_url=http://tigerports.com/bootstrap
+bootstrap_url=http://tigerports.su/bootstrap
 
 # Last version that builds without requiring a newer perl (5.8.6). Will probably# change this to 1.1.1 to get TLS v1.3 support and just add perl to bootstrap.
 ssl=openssl-1.0.2u

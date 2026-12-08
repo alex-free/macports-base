@@ -1,3 +1,15 @@
+v2.12.6.003 - 12/8/2026
+
+* Changed domain from tigerports.com to tigerports.su.
+
+v2.12.6.002 - 10/30/2026
+
+* Fixed bootstrap_configure.sh on 10.6 intel.
+
+* Removed powerpc-libcxx from base (toolchain has changed to use it as libcxx).
+
+* The upath.sh script will no longer put display envar in bash profiles for above 10.4.
+
 v2.12.6.001 - 10/9/2026
 
 * Based on v2.12.6 release with patches for 10.4.

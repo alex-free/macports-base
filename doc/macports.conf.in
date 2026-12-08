@@ -167,7 +167,7 @@ universal_archs
 # https://trac.macports.org/wiki/Mirrors#MacPortsSource for a list of
 # available servers.
 #rsync_server        	rsync.macports.org
-rsync_server        	tigerports.com
+rsync_server        	tigerports.su
 
 # Location of MacPorts base sources on rsync_server. If this references
 # a .tar file, a signed .rmd160 file must exist in the same directory
